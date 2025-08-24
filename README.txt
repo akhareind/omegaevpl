@@ -1,0 +1,1 @@
+How to deploy: Drop the whole folder to Netlify (Deploy manually) or serve with any static host.
